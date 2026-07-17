@@ -1,5 +1,6 @@
 <picture> <source media="(prefers-color-scheme: dark)" srcset="dark.svg"> <source media="(prefers-color-scheme: light)" srcset="light.svg"> <img alt="Prachi Verma" src="dark.svg"> </picture>
 ## Hi there 👋
+"I'm a passionate developer"
 
 <!--
 **prachi463/prachi463** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
