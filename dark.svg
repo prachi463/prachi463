@@ -1,0 +1,265 @@
+<svg width="1180" height="610" viewBox="0 0 1180 610" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <clipPath id="cardClip"><rect width="1180" height="610" rx="28"/></clipPath>
+  <clipPath id="leftClip"><rect x="24" y="24" width="420" height="562" rx="20"/></clipPath>
+  <clipPath id="rightClip"><rect x="464" y="24" width="692" height="562" rx="20"/></clipPath>
+
+  <linearGradient id="bg" x1="0" y1="0" x2="1180" y2="610" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#030712"/>
+    <stop offset="1" stop-color="#050914"/>
+  </linearGradient>
+
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7C3AED"/>
+    <stop offset="0.5" stop-color="#22D3EE"/>
+    <stop offset="1" stop-color="#10B981"/>
+  </linearGradient>
+
+  <linearGradient id="asciiGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8B5CF6"/>
+    <stop offset="1" stop-color="#22D3EE">
+      <animate attributeName="offset" values="1;0.6;1" dur="6s" repeatCount="indefinite"/>
+    </stop>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 0.5 0.5;360 0.5 0.5" dur="10s" repeatCount="indefinite"/>
+  </linearGradient>
+
+  <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#2563EB" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#7C3AED" stop-opacity="0.30"/>
+    <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#10B981" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+  </radialGradient>
+
+  <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </linearGradient>
+
+  <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.5"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1.5 0;1.5 0" dur="4s" repeatCount="indefinite"/>
+  </linearGradient>
+
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="14"/>
+  </filter>
+  <filter id="glowText" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.03 0"/>
+  </filter>
+</defs>
+
+<g clip-path="url(#cardClip)">
+  <rect width="1180" height="610" fill="url(#bg)"/>
+  <rect width="1180" height="610" filter="url(#noise)"/>
+
+  <!-- floating background glow blobs -->
+  <circle cx="150" cy="120" r="220" fill="url(#glowPurple)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;30 20;0 0" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1000" cy="500" r="260" fill="url(#glowBlue)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-25 -15;0 0" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="900" cy="80" r="180" fill="url(#glowGreen)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-20 25;0 0" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- scanline sweep -->
+  <rect x="0" y="-40" width="1180" height="40" fill="url(#scan)">
+    <animate attributeName="y" values="-40;650" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- floating particles -->
+  <g fill="#22D3EE">
+    <circle cx="90" cy="480" r="1.6" opacity="0.6"><animate attributeName="cy" values="480;440;480" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="370" cy="90" r="1.4" opacity="0.5"><animate attributeName="cy" values="90;60;90" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="60" r="1.5" opacity="0.5"><animate attributeName="cy" values="60;95;60" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="200" r="1.6" opacity="0.5"><animate attributeName="cy" values="200;240;200" dur="6.5s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="550" r="1.4" opacity="0.5"><animate attributeName="cy" values="550;520;550" dur="7.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- LEFT PANEL -->
+  <g>
+    <rect x="24" y="24" width="420" height="562" rx="20" fill="#0F172A" fill-opacity="0.55"/>
+    <rect x="24" y="24" width="420" height="562" rx="20" fill="none" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="24" y="24" width="420" height="562" rx="20" fill="none" stroke="url(#shimmer)" stroke-width="1.4" clip-path="url(#leftClip)"/>
+
+    <g clip-path="url(#leftClip)" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="url(#asciiGrad)" filter="url(#glowText)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" repeatCount="indefinite" additive="sum"/>
+
+      <text x="90" y="90">      .:::::::::.</text>
+      <text x="90" y="108">   :::::::::::::::::</text>
+      <text x="90" y="126">  :::::::::::::::::::::</text>
+      <text x="90" y="144"> :::::::::::::::::::::::</text>
+      <text x="90" y="162">:::::::@@@@@@@@@:::::::::</text>
+      <text x="90" y="180">::::::@@@@@@@@@@@::::::::</text>
+      <text x="90" y="198">::::::@@@@@@@@@@@::::::::</text>
+      <text x="90" y="216">:::::::@@@@@@@@@:::::::::</text>
+      <text x="90" y="234"> ::::::::::::::::::::::::</text>
+      <text x="90" y="252">  :::::::::::::::::::::</text>
+      <text x="90" y="270">   ::::: /==========\ :::</text>
+      <text x="90" y="288">   ::::: | &lt; PVERMA / &gt; | :::</text>
+      <text x="90" y="306">   ::::: \==========/ :::</text>
+      <text x="90" y="324">    ::::::::::::::::::::</text>
+      <text x="90" y="342">      ::::::::::::::::</text>
+
+      <animate attributeName="opacity" from="0" to="0" dur="0.01s"/>
+    </g>
+
+    <!-- line by line reveal masks -->
+    <g clip-path="url(#leftClip)">
+      <rect x="60" y="76" width="360" height="18" fill="#0F172A"><animate attributeName="width" values="360;0;0" keyTimes="0;0.001;1" dur="0.01s"/></rect>
+    </g>
+
+    <!-- cursor -->
+    <rect x="240" y="332" width="8" height="14" fill="#22D3EE" filter="url(#glowText)">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="52" y="530" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">root@prachi:~$ whoami</text>
+    <text x="52" y="552" font-family="Consolas, monospace" font-size="12" fill="#22D3EE">prachi_verma.dev</text>
+  </g>
+
+  <!-- RIGHT PANEL -->
+  <g>
+    <rect x="464" y="24" width="692" height="562" rx="20" fill="#0F172A" fill-opacity="0.55"/>
+    <rect x="464" y="24" width="692" height="562" rx="20" fill="none" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="464" y="24" width="692" height="562" rx="20" fill="none" stroke="url(#shimmer)" stroke-width="1.4" clip-path="url(#rightClip)"/>
+
+    <!-- terminal top bar -->
+    <circle cx="494" cy="52" r="6" fill="#FF5F56"/>
+    <circle cx="514" cy="52" r="6" fill="#FFBD2E"/>
+    <circle cx="534" cy="52" r="6" fill="#27C93F"/>
+    <text x="1120" y="57" text-anchor="end" font-family="Consolas, monospace" font-size="12" fill="#64748B">prachi@dev:~</text>
+    <line x1="464" y1="72" x2="1156" y2="72" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <text x="494" y="112" font-family="Consolas, monospace" font-size="26" font-weight="700" fill="#F8FAFC">
+      Hi 👋 I'm Prachi Verma
+      <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
+    </text>
+
+    <!-- typing role cycler -->
+    <g font-family="Consolas, monospace" font-size="20" fill="url(#accent)" filter="url(#glowText)">
+      <clipPath id="c1"><rect x="494" y="130" width="0" height="30"><animate attributeName="width" values="0;250;250;0;0" keyTimes="0;0.0625;0.219;0.25;1" dur="16s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+      <clipPath id="c2"><rect x="494" y="130" width="0" height="30"><animate attributeName="width" values="0;250;250;0;0" keyTimes="0;0.0625;0.219;0.25;1" dur="16s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
+      <clipPath id="c3"><rect x="494" y="130" width="0" height="30"><animate attributeName="width" values="0;250;250;0;0" keyTimes="0;0.0625;0.219;0.25;1" dur="16s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
+      <clipPath id="c4"><rect x="494" y="130" width="0" height="30"><animate attributeName="width" values="0;250;250;0;0" keyTimes="0;0.0625;0.219;0.25;1" dur="16s" begin="12s" repeatCount="indefinite"/></rect></clipPath>
+
+      <text x="494" y="150" clip-path="url(#c1)">Full Stack Developer</text>
+      <text x="494" y="150" clip-path="url(#c2)">SDE / Software Engineer</text>
+      <text x="494" y="150" clip-path="url(#c3)">AI / ML Enthusiast</text>
+      <text x="494" y="150" clip-path="url(#c4)">Open Source Contributor</text>
+    </g>
+    <rect x="750" y="132" width="9" height="20" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- info lines, sequential reveal -->
+    <g font-family="Consolas, monospace" font-size="14" fill="#94A3B8">
+      <text x="494" y="196">📍 Location: <tspan fill="#F8FAFC">Kanpur, India</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.05;0.1" dur="1s" fill="freeze"/></text>
+      <text x="494" y="222">🎓 Education: <tspan fill="#F8FAFC">B.Tech CSE (AI/ML), AKTU — Final Year</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.05;0.1" dur="1.6s" fill="freeze"/></text>
+      <text x="494" y="248">🎯 Current Focus: <tspan fill="#F8FAFC">SDE / Full Stack roles + AI/ML projects</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.05;0.1" dur="2.2s" fill="freeze"/></text>
+      <text x="494" y="274">🌐 Portfolio: <tspan fill="#22D3EE">portfolio-seven-hazel-14.vercel.app</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.05;0.1" dur="2.8s" fill="freeze"/></text>
+      <text x="494" y="300">✉️ Email: <tspan fill="#F8FAFC">vermaprachi463@gmail.com</tspan><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.05;0.1" dur="3.4s" fill="freeze"/></text>
+    </g>
+
+    <!-- skills pills -->
+    <g font-family="Consolas, monospace" font-size="12.5" font-weight="600">
+      <!-- row 1 -->
+      <g transform="translate(494,330)">
+        <rect width="68" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/></rect>
+        <text x="34" y="20" text-anchor="middle" fill="#F8FAFC">React</text>
+      </g>
+      <g transform="translate(570,330)">
+        <rect width="78" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.4s" repeatCount="indefinite"/></rect>
+        <text x="39" y="20" text-anchor="middle" fill="#F8FAFC">Next.js</text>
+      </g>
+      <g transform="translate(656,330)">
+        <rect width="82" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/></rect>
+        <text x="41" y="20" text-anchor="middle" fill="#F8FAFC">Node.js</text>
+      </g>
+      <g transform="translate(746,330)">
+        <rect width="98" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/></rect>
+        <text x="49" y="20" text-anchor="middle" fill="#F8FAFC">TypeScript</text>
+      </g>
+      <g transform="translate(852,330)">
+        <rect width="86" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.6s" repeatCount="indefinite"/></rect>
+        <text x="43" y="20" text-anchor="middle" fill="#F8FAFC">Tailwind</text>
+      </g>
+      <g transform="translate(946,330)">
+        <rect width="72" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/></rect>
+        <text x="36" y="20" text-anchor="middle" fill="#F8FAFC">Python</text>
+      </g>
+      <!-- row 2 -->
+      <g transform="translate(494,372)">
+        <rect width="70" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.1s" repeatCount="indefinite"/></rect>
+        <text x="35" y="20" text-anchor="middle" fill="#F8FAFC">Flask</text>
+      </g>
+      <g transform="translate(576,372)">
+        <rect width="94" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.7s" repeatCount="indefinite"/></rect>
+        <text x="47" y="20" text-anchor="middle" fill="#F8FAFC">MongoDB</text>
+      </g>
+      <g transform="translate(682,372)">
+        <rect width="78" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.9s" repeatCount="indefinite"/></rect>
+        <text x="39" y="20" text-anchor="middle" fill="#F8FAFC">MySQL</text>
+      </g>
+      <g transform="translate(772,372)">
+        <rect width="100" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.3s" repeatCount="indefinite"/></rect>
+        <text x="50" y="20" text-anchor="middle" fill="#F8FAFC">TensorFlow</text>
+      </g>
+      <g transform="translate(884,372)">
+        <rect width="56" height="30" rx="15" fill="#111827" stroke="url(#accent)" stroke-width="1.1"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/></rect>
+        <text x="28" y="20" text-anchor="middle" fill="#F8FAFC">Git</text>
+      </g>
+    </g>
+
+    <line x1="494" y1="440" x2="1126" y2="440" stroke="#ffffff" stroke-opacity="0.08"/>
+
+    <!-- social icons -->
+    <g font-family="Consolas, monospace" font-size="13" fill="#F8FAFC">
+      <g transform="translate(494,470)">
+        <circle r="18" fill="#111827" stroke="url(#accent)" stroke-width="1.2"><animate attributeName="r" values="18;19;18" dur="3s" repeatCount="indefinite"/></circle>
+        <path d="M0,-9 C-5,-9 -9,-5 -9,0 C-9,4 -6,7 -2,8 C-1,8 -1,7.5 -1,7 L-1,5 C-4,5.6 -5,4 -5,4 C-5.5,3 -6.3,2.7 -6.3,2.7 C-7.3,2 -6.2,2 -6.2,2 C-5.1,2.1 -4.5,3.2 -4.5,3.2 C-3.6,4.7 -2.1,4.3 -1.5,4 C-1.4,3.4 -1.1,3 -0.8,2.7 C-3.2,2.5 -5.8,1.6 -5.8,-2.6 C-5.8,-3.8 -5.4,-4.7 -4.6,-5.5 C-4.7,-5.8 -5.1,-7 -4.4,-8.6 C-4.4,-8.6 -3.4,-8.9 -1,-7.3 C0,-7.6 1,-7.7 2,-7.7 C3,-7.7 4,-7.6 5,-7.3 C7.4,-8.9 8.4,-8.6 8.4,-8.6 C9.1,-7 8.7,-5.8 8.6,-5.5 C9.4,-4.7 9.8,-3.8 9.8,-2.6 C9.8,1.6 7.2,2.5 4.8,2.7 C5.2,3.1 5.5,3.9 5.5,5.1 L5.5,7 C5.5,7.5 5.5,8 6.5,8 C10,7 12,4 12,0 C9,-5 5,-9 0,-9 Z" fill="#F8FAFC" transform="scale(0.9)"/>
+        <text x="0" y="34" text-anchor="middle" font-size="11" fill="#94A3B8">GitHub</text>
+      </g>
+      <g transform="translate(560,470)">
+        <circle r="18" fill="#111827" stroke="url(#accent)" stroke-width="1.2"><animate attributeName="r" values="18;19;18" dur="3.3s" repeatCount="indefinite"/></circle>
+        <text x="0" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#22D3EE">in</text>
+        <text x="0" y="34" text-anchor="middle" font-size="11" fill="#94A3B8">LinkedIn</text>
+      </g>
+      <g transform="translate(626,470)">
+        <circle r="18" fill="#111827" stroke="url(#accent)" stroke-width="1.2"><animate attributeName="r" values="18;19;18" dur="2.9s" repeatCount="indefinite"/></circle>
+        <text x="0" y="5" text-anchor="middle" font-size="12" font-weight="700" fill="#10B981">LC</text>
+        <text x="0" y="34" text-anchor="middle" font-size="11" fill="#94A3B8">LeetCode</text>
+      </g>
+      <g transform="translate(692,470)">
+        <circle r="18" fill="#111827" stroke="url(#accent)" stroke-width="1.2"><animate attributeName="r" values="18;19;18" dur="3.6s" repeatCount="indefinite"/></circle>
+        <text x="0" y="5" text-anchor="middle" font-size="12" font-weight="700" fill="#7C3AED">X</text>
+        <text x="0" y="34" text-anchor="middle" font-size="11" fill="#94A3B8">Twitter</text>
+      </g>
+      <g transform="translate(758,470)">
+        <circle r="18" fill="#111827" stroke="url(#accent)" stroke-width="1.2"><animate attributeName="r" values="18;19;18" dur="3.1s" repeatCount="indefinite"/></circle>
+        <text x="0" y="5" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">🌐</text>
+        <text x="0" y="34" text-anchor="middle" font-size="11" fill="#94A3B8">Portfolio</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- outer border shimmer -->
+  <rect x="1" y="1" width="1178" height="608" rx="27" fill="none" stroke="url(#shimmer)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1178" height="608" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+</g>
+</svg>
